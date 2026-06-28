@@ -1,0 +1,3 @@
+# No third-party packages required.
+# All dependencies (tarfile, tkinter, threading, os) are part of the Python standard library.
+# Requires Python 3.7 or higher.
